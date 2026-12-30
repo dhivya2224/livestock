@@ -1,0 +1,3 @@
+class HealthRecordService {
+  const HealthRecordService();
+}

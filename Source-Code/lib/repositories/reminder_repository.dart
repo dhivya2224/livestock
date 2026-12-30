@@ -1,0 +1,3 @@
+class ReminderRepository {
+  const ReminderRepository();
+}

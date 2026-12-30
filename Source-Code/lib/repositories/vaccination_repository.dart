@@ -1,0 +1,3 @@
+class VaccinationRepository {
+  const VaccinationRepository();
+}

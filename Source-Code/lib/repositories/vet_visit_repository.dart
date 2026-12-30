@@ -1,0 +1,3 @@
+class VetVisitRepository {
+  const VetVisitRepository();
+}

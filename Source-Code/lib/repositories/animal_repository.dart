@@ -1,0 +1,3 @@
+class AnimalRepository {
+  const AnimalRepository();
+}
